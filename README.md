@@ -1,5 +1,5 @@
 ╔══════════════════════════════════════════════════════════════════════╗
-║          🐍 PYTEST + PLAYWRIGHT COMPLETE LEARNING README          ║
+║          🐍 PYTEST + PLAYWRIGHT COMPLETE LEARNING README             ║
 ╚══════════════════════════════════════════════════════════════════════╝
 
 
@@ -13,7 +13,6 @@ Python       : 3.13.5
 Pytest       : Pytest
 Playwright   : 1.61.0
 Browser      : Chromium
-
 
 
 ══════════════════════════════════════════════════════════════════════
