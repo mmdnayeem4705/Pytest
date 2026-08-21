@@ -1,5 +1,5 @@
 ╔══════════════════════════════════════════════════════════════════════╗
-║          🐍 PYTEST + PLAYWRIGHT COMPLETE LEARNING README             ║
+║          🐍 PYTEST + PLAYWRIGHT COMPLETE LEARNING README            ║
 ╚══════════════════════════════════════════════════════════════════════╝
 
 
@@ -22,26 +22,15 @@ Browser      : Chromium
 Pytest is a Python testing framework used to write and execute
 automated tests.
 
-Instead of manually running a program and checking the result,
-we write test functions containing assertions.
-
 Example:
 
     def add(a, b):
         return a + b
 
-
-    def test_add():
-        assert add(2, 3) == 5
-
-
 Run the test:
 
     pytest
-
-
-Pytest finds the test automatically and executes it.
-
+    
 
 ══════════════════════════════════════════════════════════════════════
                      BASIC PYTEST COMMANDS
@@ -56,67 +45,17 @@ Verbose mode:
 
     pytest -v
 
-    -v = verbose
-
-
 Quiet mode:
 
     pytest -q
-
-    -q = quiet
-
 
 Show print() output:
 
     pytest -s
 
-    -s = show output
-
-
 Combine:
 
     pytest -s -q
-
-
-Run a particular file:
-
-    pytest test_users.py
-
-
-Run a particular directory:
-
-    pytest tests/
-
-
-Run one particular test:
-
-    pytest test_users.py::test_user_added
-
-
-Run tests containing a keyword:
-
-    pytest -k user
-
-
-Run tests using a marker:
-
-    pytest -m smoke
-
-
-Show registered markers:
-
-    pytest --markers
-
-
-⚠️ IMPORTANT:
-
-Use lowercase:
-
-    pytest -s -q
-
-NOT:
-
-    pytest -S -Q
 
 
 ══════════════════════════════════════════════════════════════════════
@@ -138,21 +77,6 @@ Examples:
     assert value != expected
 
 
-If the assertion is TRUE:
-
-    ✅ PASSED
-
-
-If the assertion is FALSE:
-
-    ❌ FAILED
-
-
-Simple meaning:
-
-    assert = "Check whether this is true."
-
-
 ══════════════════════════════════════════════════════════════════════
                      TEST DISCOVERY
 ══════════════════════════════════════════════════════════════════════
@@ -162,10 +86,6 @@ Pytest automatically discovers test files.
 Common test file names:
 
     test_*.py
-
-or:
-
-    *_test.py
 
 
 Common test function names:
@@ -180,60 +100,11 @@ Common test function names:
         pass
 
 
-Example:
-
-    project/
-    │
-    ├── test_login.py
-    ├── test_search.py
-    └── test_users.py
-
-
-══════════════════════════════════════════════════════════════════════
-                     PYTEST FIXTURES
-══════════════════════════════════════════════════════════════════════
-
-A fixture prepares data or resources required by a test.
-
-Example:
-
-    import pytest
-
-
-    @pytest.fixture
-    def user_data():
-        return "nayeem", "testpass"
-
-
-Test:
-
-    def test_user(user_data):
-
-        username, password = user_data
-
-        assert username == "nayeem"
-        assert password == "testpass"
-
 ══════════════════════════════════════════════════════════════════════
                      FIXTURE SETUP + TEARDOWN
 ══════════════════════════════════════════════════════════════════════
 
 Fixtures can perform setup before a test and cleanup after a test.
-
-Example:
-
-    @pytest.fixture
-    def user_data():
-
-        username = "nayeem"
-        password = "testpass"
-
-        add_user(username, password)
-
-        yield username, password
-
-        remove_user(username)
-
 
 Everything BEFORE yield:
 
@@ -249,24 +120,7 @@ Everything AFTER yield:
 
     🔴 TEARDOWN / CLEANUP
 
-══════════════════════════════════════════════════════════════════════
-                     FIXTURE SCOPES
-══════════════════════════════════════════════════════════════════════
 
-Fixtures have scopes that control how often they are created.
-
-Common scopes:
-
-    function
-    class
-    module
-    session
-
-Example:
-
-    @pytest.fixture
-    def data():
-        pass
 ══════════════════════════════════════════════════════════════════════
               FIXTURE vs PARAMETRIZE vs MARKER
 ══════════════════════════════════════════════════════════════════════
@@ -293,15 +147,6 @@ MARKER:
 
     Marker = LABEL
 
-
-Easy memory:
-
-    🔧 Fixture      → Prepare
-
-    🔁 Parametrize  → Different data
-
-    🏷️ Marker       → Category
-
 ══════════════════════════════════════════════════════════════════════
                      PYTEST LIFECYCLE
 ══════════════════════════════════════════════════════════════════════
@@ -326,11 +171,6 @@ The complete concept:
                      DESELECTED TESTS
 ══════════════════════════════════════════════════════════════════════
 
-Example:
-
-    collected 4 items / 2 deselected / 2 selected
-
-
 Meaning:
 
     4 tests were found.
@@ -339,10 +179,6 @@ Meaning:
 
     2 tests were not selected.
 
-The unselected tests are called:
-
-    DESELECTED
-
 Example:
 
     pytest -m smoke
@@ -350,23 +186,6 @@ Example:
 ══════════════════════════════════════════════════════════════════════
                MOST IMPORTANT CONCEPTS TO REMEMBER
 ══════════════════════════════════════════════════════════════════════
-Think of PLAYWRIGHT as the BROWSER AUTOMATION TOOL:
-
-    🎭 PLAYWRIGHT
-       │
-       ├── 🌐 Browser
-       │
-       ├── 📄 Page
-       │
-       ├── 🔎 Locator
-       │
-       ├── 🖱️ Click
-       │
-       ├── ⌨️ Fill
-       │
-       ├── ↵ Press
-       │
-       └── 🔗 Navigate
        
 
 ⭐ MOST IMPORTANT MEMORY TRICK ⭐
